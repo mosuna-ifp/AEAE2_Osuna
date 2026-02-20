@@ -1,0 +1,102 @@
+@charset "UTF-8";
+/* CSS Document */
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background:  pink;
+    margin: 0;
+}
+
+.home {
+    height: 589px;
+    text-align: center;
+    padding-bottom: 40px;
+    
+}
+
+.cotxe {
+    margin-bottom: 20px;
+}
+
+.cotxe img {
+    height: 550px;
+    width: auto;
+    
+}
+
+h1 {
+    align-content: center;
+    text-align: center;
+    font-size: 64px;
+    height: 20px;
+}
+
+.cos {
+    height: 780px;
+    width: 960px;
+    margin: auto;
+    
+}
+
+
+
+.contenidor {
+    height: 240px;
+    width: 300px;
+    margin-bottom: 20px;
+    margin-right: 20px;
+    float: left;
+}
+
+.nom {
+    height: 40px;
+    width: 300px;
+    background: white;
+}
+
+p {
+    margin-left: 10px;
+    margin-top: 10px;
+    float: left;
+}
+
+img {
+    height: 200px;
+    width: 300px;
+}
+
+.imatges {
+    height: 200px;
+    width: 300px;
+}
+
+.foto {
+    height: 200px;
+    width: 300px;
+    
+}
+
+.peu {
+    height: 220px;
+    align-content: center;
+    align-items: center;
+    justify-content: center;
+    display: flex;
+}
+
+.peu img {
+    height: 200px;
+    width: auto;
+}
+
+@media (max-width: 940px) {
+    .contenidor {
+        width: 100%;
+        margin: 10px 0;
+    }
+
+    .cotxe img {
+        height: 300px;
+        margin-top: 250px;
+    }
+}
+
